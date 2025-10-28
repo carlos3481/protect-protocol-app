@@ -4,22 +4,25 @@ services:
     env: node
     region: oregon
     plan: free
-    buildCommand: "cd server && npm install"
-    startCommand: "cd server && npm start"
+    buildCommand: "cd server && npm ci"
+    startCommand: "cd server && node server.js"
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
       - key: FRONTEND_URL
-        value: https://protect-frontend.onrender.com
+        sync: false
 
   - type: web
     name: protect-frontend
     env: static
-    buildCommand: "cd client && npm install && npm run build"
+    region: oregon
+    plan: free
+    buildCommand: "cd client && npm ci && npm run build"
     staticPublishPath: client/dist
     envVars:
       - key: VITE_API_URL
-        value: https://protect-backend.onrender.com/api
+        sync: false
     routes:
       - type: rewrite
         source: /*
