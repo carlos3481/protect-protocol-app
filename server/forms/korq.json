@@ -1,0 +1,789 @@
+{
+  "title": "KORQ – Cuestionario de Investigación de Desenlaces en Queratocono",
+  "instructions": "Seleccione una opción por pregunta. Si no aplica a su caso, elija 'No aplica'.",
+  "items": [
+    {
+      "id": "korq_hv_1",
+      "text": "¿Qué tanto interfiere su visión con el uso de las pantallas de ordenador (computador)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_2",
+      "text": "¿Qué tanto interfiere su visión con la conducción durante el día?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_3",
+      "text": "¿Qué tanto interfiere su visión con la conducción durante la noche?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_4",
+      "text": "¿Qué tanto interfiere su visión con la lectura de los avisos en la calle?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_5",
+      "text": "¿Qué tanto interfiere su visión con el ver televisión?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_6",
+      "text": "¿Qué tanto interfiere su visión con el subir o bajar escaleras?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_7",
+      "text": "¿Qué tanto interfiere su visión con evitar los objetos que están en su camino?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_8",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para realizar su trabajo?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_9",
+      "text": "¿Qué tanto interfiere su visión con la capacidad para ver objetos lejanos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_10",
+      "text": "¿Qué tanto interfieren las luces que se acercan con su habilidad para ver, y para realizar sus labores?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_11",
+      "text": "¿Qué tanto interfiere su visión con su capacidad de hacer tareas finas a distancia cercana?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_12",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para realizar sus pasatiempos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_13",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para reconocer rostros?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_14",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para ver en condiciones de poca luz?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_15",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para realizar las actividades del hogar (por limpiar, planchar, lavar, ducharse)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_16",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para percibir la profundidad?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_17",
+      "text": "¿Qué tanto interfiere su visión con su capacidad para ver objetos pequeños a la distancia (por ejemplo pelotas de golf, dardos)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_hv_18",
+      "text": "¿Qué tanto interfiere su visión en su capacidad para realizar tareas que requieren buena visión (por ejemplo tomar fotografías, usar un microscopio o binoculares)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_1",
+      "text": "¿Qué tanto le molesta su visión distorsionada?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_2",
+      "text": "¿Qué tanto le molesta el deslumbramiento o el tener que usar anteojos de sol todo el tiempo?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_3",
+      "text": "¿Qué tanto interfiere un día soleado e iluminado con su capacidad para ver y para realizar sus tareas?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_4",
+      "text": "¿Qué tanto le molesta el tener que usar lentes de contacto semi-rígidos o rígidos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_5",
+      "text": "¿Qué tanto le molesta el tener dolores de cabeza cuando usa sus anteojos o lentes de contacto?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_6",
+      "text": "¿Qué tanto le molesta tener ojos secos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_7",
+      "text": "Con respecto a sus ojos y su visión: ¿Qué tanto le molestan los días con mucho viento?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_8",
+      "text": "Con respecto a sus ojos y su visión: ¿Qué tanto le molestan cuando está cansado?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_9",
+      "text": "Con respecto a sus ojos y su visión: ¿Qué tanto le molestan los días secos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_10",
+      "text": "Con respecto a sus ojos y su visión: ¿Qué tanto le molestan los días con mucho polvo?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "korq_sym_11",
+      "text": "Con respecto a sus ojos y su visión: ¿Qué tanto le molestan los ambientes con humo?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "No aplica",
+          "value": "NA"
+        },
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Un poco",
+          "value": 2
+        },
+        {
+          "label": "Bastante",
+          "value": 3
+        },
+        {
+          "label": "Mucho",
+          "value": 4
+        }
+      ]
+    }
+  ]
+}

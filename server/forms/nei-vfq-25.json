@@ -1,0 +1,736 @@
+{
+  "title": "NEI VFQ-25 – Cuestionario de Función Visual",
+  "instructions": "Seleccione una opción por pregunta. Algunas preguntas aparecen solo si aplica (por ejemplo, manejo de automóvil).",
+  "items": [
+    {
+      "id": "nei_q1",
+      "text": "Actualmente, diría usted que su vista (usando espejuelos o lentes de contacto, si los usa) es:",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Excelente",
+          "value": 1
+        },
+        {
+          "label": "Muy buena",
+          "value": 2
+        },
+        {
+          "label": "Buena",
+          "value": 3
+        },
+        {
+          "label": "Regular",
+          "value": 4
+        },
+        {
+          "label": "Mala",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q2",
+      "text": "¿Qué tan seguido se preocupa acerca de su vista?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Todo el tiempo",
+          "value": 1
+        },
+        {
+          "label": "La mayor parte del tiempo",
+          "value": 2
+        },
+        {
+          "label": "Parte del tiempo",
+          "value": 3
+        },
+        {
+          "label": "Una pequeña parte del tiempo",
+          "value": 4
+        },
+        {
+          "label": "Nunca o casi nunca",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q3",
+      "text": "¿Cuánto dolor o malestar ha sentido en los ojos o alrededor de los ojos (ardor, picazón, dolor)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Nada",
+          "value": 1
+        },
+        {
+          "label": "Leve",
+          "value": 2
+        },
+        {
+          "label": "Moderado",
+          "value": 3
+        },
+        {
+          "label": "Severo",
+          "value": 4
+        },
+        {
+          "label": "Muy severo",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q4",
+      "text": "¿Cuánta dificultad tiene para leer la letra regular de los periódicos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q5",
+      "text": "¿Cuánta dificultad tiene para hacer trabajos o pasatiempos que requieren ver bien de cerca (cocinar, coser, arreglar, usar herramientas)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q6",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para encontrar algo en una repisa llena de cosas?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q7",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para leer los nombres de las calles o de las tiendas?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q8",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para bajar escalones cuando hay poca luz o es de noche?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q9",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para notar objetos a los lados cuando va caminando?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q10",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para ver cómo reacciona la gente cuando usted dice algo?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q11",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para escoger y coordinar su propia ropa?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q12",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para visitar a la gente en su casa, en fiestas o restaurantes?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q13",
+      "text": "A causa de su vista, ¿cuánta dificultad tiene para salir al cine, al teatro o a ver eventos deportivos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        },
+        {
+          "label": "No puede hacerlo por su vista",
+          "value": 5
+        },
+        {
+          "label": "Dejó de hacerlo por otras razones o no está interesado/a",
+          "value": "NA"
+        }
+      ]
+    },
+    {
+      "id": "nei_q14",
+      "text": "¿Maneja usted un carro en la actualidad, al menos de vez en cuando?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Sí",
+          "value": "si"
+        },
+        {
+          "label": "No",
+          "value": "no"
+        }
+      ]
+    },
+    {
+      "id": "nei_q14a",
+      "text": "Si no maneja actualmente: ¿Nunca ha manejado o dejó de hacerlo?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Nunca he manejado",
+          "value": "nunca"
+        },
+        {
+          "label": "Dejó de manejar por su vista",
+          "value": "vista"
+        },
+        {
+          "label": "Dejó de manejar por otras razones",
+          "value": "otras"
+        },
+        {
+          "label": "Dejó de manejar por su vista y otras razones",
+          "value": "mixta"
+        }
+      ],
+      "showIf": {
+        "id": "nei_q14",
+        "equals": "no"
+      }
+    },
+    {
+      "id": "nei_q14c",
+      "text": "Si actualmente maneja: ¿Cuánta dificultad tiene para manejar durante el día por lugares conocidos?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        }
+      ],
+      "showIf": {
+        "id": "nei_q14",
+        "equals": "si"
+      }
+    },
+    {
+      "id": "nei_q14d",
+      "text": "¿Cuánta dificultad tiene usted para manejar de noche?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Ninguna dificultad",
+          "value": 1
+        },
+        {
+          "label": "Un poco de dificultad",
+          "value": 2
+        },
+        {
+          "label": "Moderada dificultad",
+          "value": 3
+        },
+        {
+          "label": "Mucha dificultad",
+          "value": 4
+        }
+      ],
+      "showIf": {
+        "id": "nei_q14",
+        "equals": "si"
+      }
+    },
+    {
+      "id": "nei_q15",
+      "text": "¿Qué tan seguido ha realizado menos trabajo del que le hubiera gustado a causa de su vista?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Todo el tiempo",
+          "value": 1
+        },
+        {
+          "label": "La mayor parte del tiempo",
+          "value": 2
+        },
+        {
+          "label": "Parte del tiempo",
+          "value": 3
+        },
+        {
+          "label": "Una pequeña parte del tiempo",
+          "value": 4
+        },
+        {
+          "label": "Nunca o casi nunca",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q16",
+      "text": "¿Qué tan seguido está limitado/a por su vista en cuanto al tiempo que puede trabajar o hacer otras cosas?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Todo el tiempo",
+          "value": 1
+        },
+        {
+          "label": "La mayor parte del tiempo",
+          "value": 2
+        },
+        {
+          "label": "Parte del tiempo",
+          "value": 3
+        },
+        {
+          "label": "Una pequeña parte del tiempo",
+          "value": 4
+        },
+        {
+          "label": "Nunca o casi nunca",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q17",
+      "text": "¿Qué tan seguido no puede hacer lo que quisiera por dolor o malestar ocular (ardor, picazón, dolor)?",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Todo el tiempo",
+          "value": 1
+        },
+        {
+          "label": "La mayor parte del tiempo",
+          "value": 2
+        },
+        {
+          "label": "Parte del tiempo",
+          "value": 3
+        },
+        {
+          "label": "Una pequeña parte del tiempo",
+          "value": 4
+        },
+        {
+          "label": "Nunca o casi nunca",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q18",
+      "text": "Me quedo en casa la mayor parte del tiempo a causa de mi vista.",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Totalmente de acuerdo",
+          "value": 1
+        },
+        {
+          "label": "De acuerdo",
+          "value": 2
+        },
+        {
+          "label": "Ni de acuerdo ni en desacuerdo",
+          "value": 3
+        },
+        {
+          "label": "En desacuerdo",
+          "value": 4
+        },
+        {
+          "label": "Totalmente en desacuerdo",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q19",
+      "text": "Me siento frustrado/a gran parte del tiempo a causa de mi vista.",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Totalmente de acuerdo",
+          "value": 1
+        },
+        {
+          "label": "De acuerdo",
+          "value": 2
+        },
+        {
+          "label": "Ni de acuerdo ni en desacuerdo",
+          "value": 3
+        },
+        {
+          "label": "En desacuerdo",
+          "value": 4
+        },
+        {
+          "label": "Totalmente en desacuerdo",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q20",
+      "text": "Tengo mucho menos control sobre lo que hago a causa de mi vista.",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Totalmente de acuerdo",
+          "value": 1
+        },
+        {
+          "label": "De acuerdo",
+          "value": 2
+        },
+        {
+          "label": "Ni de acuerdo ni en desacuerdo",
+          "value": 3
+        },
+        {
+          "label": "En desacuerdo",
+          "value": 4
+        },
+        {
+          "label": "Totalmente en desacuerdo",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q21",
+      "text": "A causa de mi vista, tengo que depender demasiado en lo que otra gente me dice.",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Totalmente de acuerdo",
+          "value": 1
+        },
+        {
+          "label": "De acuerdo",
+          "value": 2
+        },
+        {
+          "label": "Ni de acuerdo ni en desacuerdo",
+          "value": 3
+        },
+        {
+          "label": "En desacuerdo",
+          "value": 4
+        },
+        {
+          "label": "Totalmente en desacuerdo",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q22",
+      "text": "Necesito mucha ayuda de otras personas a causa de mi vista.",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Totalmente de acuerdo",
+          "value": 1
+        },
+        {
+          "label": "De acuerdo",
+          "value": 2
+        },
+        {
+          "label": "Ni de acuerdo ni en desacuerdo",
+          "value": 3
+        },
+        {
+          "label": "En desacuerdo",
+          "value": 4
+        },
+        {
+          "label": "Totalmente en desacuerdo",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "nei_q23",
+      "text": "Me preocupa hacer cosas que me causen vergüenza a mí o a otros por mi vista.",
+      "type": "likert",
+      "options": [
+        {
+          "label": "Totalmente de acuerdo",
+          "value": 1
+        },
+        {
+          "label": "De acuerdo",
+          "value": 2
+        },
+        {
+          "label": "Ni de acuerdo ni en desacuerdo",
+          "value": 3
+        },
+        {
+          "label": "En desacuerdo",
+          "value": 4
+        },
+        {
+          "label": "Totalmente en desacuerdo",
+          "value": 5
+        }
+      ]
+    }
+  ]
+}
