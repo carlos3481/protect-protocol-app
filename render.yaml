@@ -16,7 +16,6 @@ services:
   - type: web
     name: protect-frontend
     env: static
-    region: oregon
     plan: free
     buildCommand: "cd client && npm ci && npm run build"
     staticPublishPath: client/dist
