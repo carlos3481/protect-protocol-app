@@ -13,10 +13,8 @@ services:
       - key: FRONTEND_URL
         sync: false
 
-  - type: web
+  - type: static
     name: protect-frontend
-    env: static
-    plan: free
     buildCommand: "cd client && npm ci && npm run build"
     staticPublishPath: client/dist
     envVars:
